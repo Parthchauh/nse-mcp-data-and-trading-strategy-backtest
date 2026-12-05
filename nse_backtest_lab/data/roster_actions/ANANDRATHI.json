@@ -1,0 +1,92 @@
+{
+  "symbol": "ANANDRATHI",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 14,
+  "actions": [
+    {
+      "exDate": "2022-01-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-08-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-10-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-10-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-03",
+      "actionType": "OTHER",
+      "purpose": "Buyback",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 9 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-10-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-03-05",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2025-05-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-10-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-03",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2026-10-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

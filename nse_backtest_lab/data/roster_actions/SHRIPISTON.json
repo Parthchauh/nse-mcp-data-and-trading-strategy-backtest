@@ -1,0 +1,80 @@
+{
+  "symbol": "SHRIPISTON",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 12,
+  "actions": [
+    {
+      "exDate": "2022-02-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-06-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-24",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2024-02-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-16",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "symbol": "RELIANCE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-08-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-20",
+      "actionType": "OTHER",
+      "purpose": "Demerger",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 9 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-10-28",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2025-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5.5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ],
+  "source_windows": [
+    {
+      "symbol": "RELIANCE",
+      "from": "2021-12-06",
+      "to": "2021-12-31",
+      "count": 0,
+      "actions": []
+    },
+    {
+      "symbol": "RELIANCE",
+      "from": "2022-01-01",
+      "to": "2022-12-31",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2022-08-18",
+          "actionType": "DIVIDEND",
+          "purpose": "Dividend - Rs 8 Per Share",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "from": "2023-01-01",
+      "to": "2023-12-31",
+      "count": 2,
+      "actions": [
+        {
+          "exDate": "2023-07-20",
+          "actionType": "OTHER",
+          "purpose": "Demerger",
+          "adjustmentFactor": 1.0
+        },
+        {
+          "exDate": "2023-08-21",
+          "actionType": "DIVIDEND",
+          "purpose": "Dividend - Rs 9 Per Share",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "from": "2024-01-01",
+      "to": "2024-12-31",
+      "count": 2,
+      "actions": [
+        {
+          "exDate": "2024-08-19",
+          "actionType": "DIVIDEND",
+          "purpose": "Dividend - Rs 10 Per Share",
+          "adjustmentFactor": 1.0
+        },
+        {
+          "exDate": "2024-10-28",
+          "actionType": "BONUS",
+          "purpose": "Bonus 1:1",
+          "adjustmentFactor": 0.5
+        }
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "from": "2025-01-01",
+      "to": "2025-12-31",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2025-08-14",
+          "actionType": "DIVIDEND",
+          "purpose": "Dividend - Rs 5.5 Per Share",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "from": "2026-01-01",
+      "to": "2026-12-04",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2026-06-05",
+          "actionType": "DIVIDEND",
+          "purpose": "Dividend - Rs 6 Per Share",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "symbol": "BLS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 11,
+  "actions": [
+    {
+      "exDate": "2022-02-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-05-13",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2022-09-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 0.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-12-08",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2023-02-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

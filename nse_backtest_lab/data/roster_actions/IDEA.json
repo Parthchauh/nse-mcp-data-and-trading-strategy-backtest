@@ -1,0 +1,91 @@
+{
+  "symbol": "IDEA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2022-08-18",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-07",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-20",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    }
+  ],
+  "source_windows": [
+    {
+      "symbol": "IDEA",
+      "from": "2021-12-06",
+      "to": "2021-12-31",
+      "count": 0,
+      "actions": []
+    },
+    {
+      "symbol": "IDEA",
+      "from": "2022-01-01",
+      "to": "2022-12-31",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2022-08-18",
+          "actionType": "OTHER",
+          "purpose": "Annual General Meeting",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "IDEA",
+      "from": "2023-01-01",
+      "to": "2023-12-31",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2023-07-07",
+          "actionType": "OTHER",
+          "purpose": "Annual General Meeting",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "IDEA",
+      "from": "2024-01-01",
+      "to": "2024-12-31",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2024-08-20",
+          "actionType": "OTHER",
+          "purpose": "Annual General Meeting",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "IDEA",
+      "from": "2025-01-01",
+      "to": "2025-12-31",
+      "count": 0,
+      "actions": []
+    },
+    {
+      "symbol": "IDEA",
+      "from": "2026-01-01",
+      "to": "2026-12-04",
+      "count": 0,
+      "actions": []
+    }
+  ]
+}

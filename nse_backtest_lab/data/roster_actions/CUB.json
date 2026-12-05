@@ -1,0 +1,44 @@
+{
+  "symbol": "CUB",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-08-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-12",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:3",
+      "adjustmentFactor": 0.75
+    },
+    {
+      "exDate": "2026-07-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

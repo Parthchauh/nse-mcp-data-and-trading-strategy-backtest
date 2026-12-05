@@ -1,0 +1,56 @@
+{
+  "symbol": "BSE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 8,
+  "actions": [
+    {
+      "exDate": "2022-03-21",
+      "actionType": "BONUS",
+      "purpose": "Bonus 2:1",
+      "adjustmentFactor": 0.3333
+    },
+    {
+      "exDate": "2022-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 13.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 12 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-14",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 23 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-23",
+      "actionType": "BONUS",
+      "purpose": "Bonus 2:1",
+      "adjustmentFactor": 0.3333
+    },
+    {
+      "exDate": "2026-07-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

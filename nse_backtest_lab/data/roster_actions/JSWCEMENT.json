@@ -1,0 +1,14 @@
+{
+  "symbol": "JSWCEMENT",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2026-07-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

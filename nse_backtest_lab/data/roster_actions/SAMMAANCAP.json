@@ -1,0 +1,32 @@
+{
+  "symbol": "SAMMAANCAP",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2022-09-21",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-01",
+      "actionType": "OTHER",
+      "purpose": "Rights 1:2 @ Premium Rs 148/-",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

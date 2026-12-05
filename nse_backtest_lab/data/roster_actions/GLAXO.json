@@ -1,0 +1,44 @@
+{
+  "symbol": "GLAXO",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-07-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 30  Per Share/Special Dividend- Rs 60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 32  Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 32 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 12 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 42 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 57 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

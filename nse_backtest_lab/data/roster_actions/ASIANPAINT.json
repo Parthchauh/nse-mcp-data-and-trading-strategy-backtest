@@ -1,0 +1,68 @@
+{
+  "symbol": "ASIANPAINT",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-06-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 15.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-10-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4.40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 21.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 28.15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 20.55 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 23 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.75 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

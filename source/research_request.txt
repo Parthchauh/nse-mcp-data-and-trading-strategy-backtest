@@ -1,0 +1,89 @@
+Act as the lead quantitative researcher and backtest engineer for OptiWealth. Work in the supplied repository and execute the research end to end. I want actual backtest results, reproducible code, and a ranked shortlist I can inspect.
+
+MY RESEARCH QUESTION
+
+Across the full Nifty 500 universe and all 120 strategies in my existing registry, which strategies historically delivered the best combination of low portfolio drawdown, high realized reward-to-risk, and positive net expectancy? Which of those results remain credible under higher costs, across different periods, and after accounting for how many strategies were tested?
+
+A six-stock sample was used previously to check the engine. I am asking for the full study. A successful run must show exactly which stocks, dates, strategies, and portfolio simulations it covered. A stock that never triggers an entry still counts as evaluated if its inputs were valid and the rule was actually evaluated.
+
+1. START FROM MY EXISTING WORK
+
+Open NSE_Nifty500_Five_Year_Data_and_Backtest_Workspace.zip. Inspect the registry, strategy source cards, coverage reports, corporate-action audit, engine, ranking code, and existing tests. Read FULL_UNIVERSE_README.md. Preserve the original inputs. Record the code version, configuration, and input hashes used for the final run.
+
+The expected starting inventory is 120 strategy IDs, 500 roster securities, and 1,241 archived trading sessions from 2021-12-06 through 2026-12-04. Verify these counts from the files. Reuse verified downloads and resume partial collections. You have my approval to use official NSE Bhavcopy bulk archives for daily prices and the NSE MCP for corporate actions and cross-checks.
+
+Use the exact strategy rules from my registry. Preserve each ID and its parameters. Identify strategies with identical trading logic, including checking IDs 023 and 024. Report each ID for completeness and count equivalent implementations once when assessing independent evidence.
+
+2. ESTABLISH THE UNIVERSE AND DATA QUALITY
+
+Run a full study on all 500 securities in the supplied constituent snapshot. Label the snapshot date and the survivorship bias that comes from applying that roster historically. If official historical membership and prices for former members can be recovered, run a separate point-in-time study using membership effective on each signal date. Keep the results of the two studies separately identifiable.
+
+Build a security master that handles ticker changes, ISIN changes, listing dates, trading series, suspensions, and corporate actions. Resolve exceptions against official records. Do not stitch histories based only on a matching ticker. Preserve valid shorter histories for IPOs. Never backfill prices before listing or turn a missing or suspended session into an executable bar.
+
+Check split and bonus factors, dividends, rights issues, mergers, and demergers. Keep signal-price adjustments, executable prices, share quantities, and cash entitlements consistent. Verify that holding through an event produces the correct portfolio value and that distributions are counted once. For an unresolved event, identify exactly which security, dates, positions, and strategy results it could affect. Continue independent work.
+
+Verify OHLC consistency, duplicate rows, volume and delivery units, benchmark alignment, and indicator warm-up. Preserve the distinction between a price used to value an open position and a price at which an order could actually fill. Write an exception log with source evidence.
+
+3. ACCOUNT FOR EVERY STRATEGY AND EVERY STOCK
+
+Create a 120 × 500 coverage matrix, or an equivalent 60,000-row table if the inventory is confirmed. For every strategy–security pair record eligible dates, evaluated dates, signal count, filled trades, and a clear status. Distinguish a valid zero-signal result from insufficient warm-up, unavailable inputs, and an unimplemented rule. For cross-sectional strategies, evaluate the eligible universe together and record each security’s participation.
+
+For each strategy, verify its timeframe, indicators, entry, exit, initial stop or other risk definition, sizing, and required data against its source card. Fetch missing official inputs where available, including delivery history, benchmarks, sector membership, and timestamped events. If a rule requires five-minute bars, historical volume-at-price, proprietary indicator levels, or an unrecorded discretionary decision, identify that dependency precisely. Daily OHLC cannot establish an intraday sequence.
+
+Do not silently substitute an approximation or invent a missing rule to improve the completion count. If one strategy is blocked, run the others. Report the exact remaining input needed to finish each blocked ID. If all 120 are genuinely testable, execute all 120.
+
+4. SIMULATE THE PORTFOLIO I COULD HAVE HELD
+
+Run one shared-capital portfolio per strategy across the full universe. Portfolio drawdown must come from its marked-to-market equity curve, including open positions and cash. Averaging 500 independent stock drawdowns cannot answer my question.
+
+Use only information available at the decision timestamp. For a signal confirmed at the daily close, the default earliest fill is the next eligible open. Use a different fill only where the source rule and data support it. Define how the engine handles gaps through stops, limit orders, and sessions where the daily high and low touch both the stop and target. Use a conservative stated convention when event order is unknown and measure its impact on finalists.
+
+Use the repository’s documented starting capital, cash limits, position limits, and tie-breaking rules. If a portfolio assumption is missing, choose a reproducible default, record it, and use it consistently. When simultaneous signals exceed available cash, select using only information available then. Record rejected orders and reasons.
+
+Run the common comparison at 0.25% of current portfolio equity in planned initial risk per trade wherever the strategy defines measurable initial risk. Preserve any materially different native sizing in a separately labeled run. If initial risk is undefined, report return-based metrics and mark R-based metrics unavailable. Do not manufacture a stop to make the strategy rankable. Account for actual losses beyond planned risk when prices gap.
+
+Use the workspace cost assumptions for comparability: base case of 15 bps costs plus 10 bps slippage per side, and stress case of 30 plus 20 bps per side. Verify how the engine applies them and avoid double counting. Report these as modeling assumptions. Apply entry and exit costs to actual turnover.
+
+5. MEASURE WHAT I MEAN BY “BEST”
+
+For every completed strategy, report the following for the full period and the evaluation period, under both cost settings.
+
+• Portfolio maximum drawdown in percent, peak date, trough date, recovery date if recovered, and longest time underwater.
+• Realized reward-to-risk, defined as average winning trade in net R divided by the absolute average losing trade in net R.
+• Net expectancy, defined as the arithmetic mean of net R across all closed trades, including breakeven trades. Define 1R as that trade’s planned monetary risk at entry.
+• CAGR, total return, Calmar ratio, profit factor, win rate, closed trades, distinct stocks traded, average exposure, peak exposure, and turnover.
+• Worst realized trade in R, worst month, and the share of profits contributed by the five most profitable stocks.
+• Annual results and performance relative to the supplied Nifty 500 benchmark. Label whether the benchmark includes dividends and disclose any mismatch with portfolio returns.
+
+Keep unavailable or mathematically undefined metrics explicit. A strategy with zero trades has zero observed drawdown but provides no evidence of low trading risk. A strategy with one enormous winning trade deserves a concentration flag.
+
+6. VALIDATE BEFORE SELECTING WINNERS
+
+Keep parameters fixed to the registry for the primary study. Use 2025-01-01 through 2026-12-04 as the retrospective evaluation window. The earlier pilot already overlapped part of this period, so disclose that it is not a pristine blind holdout. Report development-period results separately. Explain how positions open at the evaluation boundary are treated.
+
+Use a common comparison period for the main ranking and show strategy-specific available history separately. Include year-by-year or walk-forward stability checks. For finalists, examine dependence on a few stocks, a single year, or one favorable fill convention. Estimate uncertainty in expectancy and drawdown using time blocks that preserve clustered market activity. Report the method and block length. Explain how testing 120 variants affects confidence in the apparent winner.
+
+Apply these initial shortlist criteria to the evaluation window:
+• Portfolio maximum drawdown no greater than 10% in both base and stress runs.
+• Positive net expectancy and positive CAGR in both runs.
+• At least 100 closed trades, including at least 10 winners and 10 losers.
+• Sufficient validated coverage to support the stated universe and period.
+
+These are research thresholds, not a guarantee of future risk. If nobody qualifies, say “No strategy qualified” and show which thresholds the closest candidates missed. Do not loosen the filters after seeing the results.
+
+Among qualifiers, identify the strategies for which no competitor is at least as good on every objective and strictly better on one. Use lower drawdown, higher realized reward-to-risk, higher expectancy, and higher CAGR as the objectives. Then identify the lowest-drawdown qualifier, highest-expectancy qualifier, and highest realized reward-to-risk qualifier. Give a balanced choice only if you can explain its trade-off in plain language. Show exposure alongside drawdown so I can see how much time each strategy spent in cash.
+
+7. DELIVER THE EVIDENCE
+
+Provide these downloadable outputs:
+• A strategy leaderboard with all 120 IDs, including blocked IDs and reasons.
+• The complete strategy–security coverage table.
+• Daily portfolio equity and drawdown curves, trade ledgers, and rejected orders for completed simulations. Use compressed files where helpful.
+• A data-quality and unresolved-dependency report, the exact run configuration, and a single command that reproduces the study.
+• A short research report with the shortlist, annual performance, cost sensitivity, benchmark comparison, and equity and drawdown charts for finalists.
+
+Before declaring completion, reconcile trade-ledger P&L, corporate-action cash flows, open-position values, and ending cash to portfolio equity. Independently recompute drawdown and expectancy for each finalist from the exported curves and ledger. Run existing tests and add targeted checks for any material engine defect you fix.
+
+Start the final response with actual counts: roster stocks, strategies in the registry, strategies fully tested, partially tested, blocked, and strategies passing every shortlist criterion. Then show a compact table with strategy ID, strategy name, stocks evaluated, stocks traded, trade count, base and stress drawdown, base and stress expectancy, realized reward-to-risk, CAGR, and average exposure. Clearly identify the period and cost case for each metric.
+
+Execute the work and persist checkpoints. A successful download, a six-stock pilot, or a list of implementation steps is an intermediate result. If a dependency prevents full completion, deliver all verified results you can produce and identify the smallest specific input needed to finish the rest.

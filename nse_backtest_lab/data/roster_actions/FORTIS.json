@@ -1,0 +1,32 @@
+{
+  "symbol": "FORTIS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2023-07-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

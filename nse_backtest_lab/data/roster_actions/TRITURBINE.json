@@ -1,0 +1,62 @@
+{
+  "symbol": "TRITURBINE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 9,
+  "actions": [
+    {
+      "exDate": "2022-08-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.85 Per Share/ Special Dividend - Re 0.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-12-22",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.30 Per Share/ Special Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-06",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

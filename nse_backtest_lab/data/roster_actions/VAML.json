@@ -1,0 +1,14 @@
+{
+  "symbol": "VAML",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2026-08-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 8 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

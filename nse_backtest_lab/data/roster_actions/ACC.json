@@ -1,0 +1,38 @@
+{
+  "symbol": "ACC",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-04-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 58 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 9.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

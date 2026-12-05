@@ -1,0 +1,62 @@
+{
+  "symbol": "APTUS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 9,
+  "actions": [
+    {
+      "exDate": "2022-12-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

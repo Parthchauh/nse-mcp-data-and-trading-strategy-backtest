@@ -1,0 +1,32 @@
+{
+  "symbol": "CGPOWER",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2023-03-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-03-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-01-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.30 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

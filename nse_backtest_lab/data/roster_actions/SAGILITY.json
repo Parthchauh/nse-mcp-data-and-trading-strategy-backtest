@@ -1,0 +1,26 @@
+{
+  "symbol": "SAGILITY",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2025-11-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.05 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.15 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "symbol": "POLYCAB",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-06-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 14 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 35 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 47 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

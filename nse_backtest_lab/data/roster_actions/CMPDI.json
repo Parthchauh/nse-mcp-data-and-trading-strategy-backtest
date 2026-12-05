@@ -1,0 +1,26 @@
+{
+  "symbol": "CMPDI",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2026-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.05 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.06 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  1.05 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

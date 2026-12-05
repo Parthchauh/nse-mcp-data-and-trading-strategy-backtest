@@ -1,0 +1,38 @@
+{
+  "symbol": "ICICILIFE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-06-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 0.55 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.85 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.65 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "JINDALSTEL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-03-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

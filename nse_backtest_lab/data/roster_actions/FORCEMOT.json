@@ -1,0 +1,44 @@
+{
+  "symbol": "FORCEMOT",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-09-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-28",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

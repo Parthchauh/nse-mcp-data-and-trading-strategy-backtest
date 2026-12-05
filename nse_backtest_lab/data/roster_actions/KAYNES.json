@@ -1,0 +1,14 @@
+{
+  "symbol": "KAYNES",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2023-09-08",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

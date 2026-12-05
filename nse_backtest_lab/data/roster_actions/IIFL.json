@@ -1,0 +1,56 @@
+{
+  "symbol": "IIFL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 8,
+  "actions": [
+    {
+      "exDate": "2022-02-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-06-30",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-24",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-01-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-04-23",
+      "actionType": "OTHER",
+      "purpose": "Rights 1:9 @ Premium Rs 298/-",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-23",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-01-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

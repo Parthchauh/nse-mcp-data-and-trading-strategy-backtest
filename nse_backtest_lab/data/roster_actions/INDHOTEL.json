@@ -1,0 +1,38 @@
+{
+  "symbol": "INDHOTEL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-06-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 0.40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.25 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3.25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "symbol": "NUVAMA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2024-08-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 81.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 63 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 69 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-12-26",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+      "adjustmentFactor": 0.2
+    },
+    {
+      "exDate": "2026-05-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 14 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

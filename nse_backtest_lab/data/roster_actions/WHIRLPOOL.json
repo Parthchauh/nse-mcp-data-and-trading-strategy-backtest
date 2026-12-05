@@ -1,0 +1,38 @@
+{
+  "symbol": "WHIRLPOOL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-06-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

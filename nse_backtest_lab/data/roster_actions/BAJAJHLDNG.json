@@ -1,0 +1,68 @@
+{
+  "symbol": "BAJAJHLDNG",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  110 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 13 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 110 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 21 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 65 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 28 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 65 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 80 Per Share & Special Dividend Rs 50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 65 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

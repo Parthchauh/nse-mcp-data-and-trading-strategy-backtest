@@ -1,0 +1,44 @@
+{
+  "symbol": "BRIGADE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-17",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:3",
+      "adjustmentFactor": 0.75
+    },
+    {
+      "exDate": "2026-08-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

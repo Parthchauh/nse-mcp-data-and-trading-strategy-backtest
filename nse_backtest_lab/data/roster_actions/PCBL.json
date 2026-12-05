@@ -1,0 +1,68 @@
+{
+  "symbol": "PCBL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-02-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-04-11",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2022-06-20",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-04",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-01-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-21",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-01-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-10-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

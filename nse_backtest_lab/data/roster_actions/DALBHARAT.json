@@ -1,0 +1,68 @@
+{
+  "symbol": "DALBHARAT",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-11-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-10-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-10-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-10-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

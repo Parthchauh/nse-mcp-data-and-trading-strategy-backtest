@@ -1,0 +1,68 @@
+{
+  "symbol": "LTM",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend- Rs 30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-01-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-10-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 45 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-10-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 20  Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 45 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-10-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 53 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

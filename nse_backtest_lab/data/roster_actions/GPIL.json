@@ -1,0 +1,56 @@
+{
+  "symbol": "GPIL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 8,
+  "actions": [
+    {
+      "exDate": "2022-08-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-03-31",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-28",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share/Special Dividend - Rs 1.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-10-04",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share",
+      "adjustmentFactor": 0.2
+    },
+    {
+      "exDate": "2025-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

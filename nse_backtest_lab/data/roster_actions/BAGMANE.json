@@ -1,0 +1,20 @@
+{
+  "symbol": "BAGMANE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 2,
+  "actions": [
+    {
+      "exDate": "2026-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 1.50 Per Unit Consists Of Rs 1.3748 Per Unit As Dividend & Re 0.1252 Per Unit As Interest",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 1.55 Per Unit Consists Of Rs 1.22 Per Unit As Dividend & Re 0.33 Per Unit As Interest",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

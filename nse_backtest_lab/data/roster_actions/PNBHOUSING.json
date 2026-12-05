@@ -1,0 +1,26 @@
+{
+  "symbol": "PNBHOUSING",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2023-04-05",
+      "actionType": "OTHER",
+      "purpose": "Rights 29:54@ Premium Rs 265/-",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

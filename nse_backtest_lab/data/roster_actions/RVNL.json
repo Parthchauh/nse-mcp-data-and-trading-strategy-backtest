@@ -1,0 +1,56 @@
+{
+  "symbol": "RVNL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 8,
+  "actions": [
+    {
+      "exDate": "2022-03-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend Re 1.58 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  0.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-04-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  1.77 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.36 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 2.11 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.72 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.71 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

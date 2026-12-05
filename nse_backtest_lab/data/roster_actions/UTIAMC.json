@@ -1,0 +1,38 @@
+{
+  "symbol": "UTIAMC",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-07-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 21 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 24 Per Share & Special Dividend Rs 23 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 26 Per Share And Special Dividend Rs 22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 40 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

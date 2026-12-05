@@ -1,0 +1,44 @@
+{
+  "symbol": "TATACONSUM",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-06-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  6.05 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 8.45 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-26",
+      "actionType": "OTHER",
+      "purpose": "Rights 1:26 @ Premium Rs 817/-",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

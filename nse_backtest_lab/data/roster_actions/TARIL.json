@@ -1,0 +1,44 @@
+{
+  "symbol": "TARIL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-07-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 0.15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-14",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2025-05-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.20  Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

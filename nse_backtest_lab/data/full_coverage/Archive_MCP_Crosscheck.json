@@ -1,0 +1,36 @@
+{
+  "tcs_archive_vs_mcp": {
+    "overlap": 1234,
+    "mismatch_counts": {
+      "open": 1,
+      "high": 1,
+      "low": 1,
+      "close": 1,
+      "volume": 1
+    },
+    "mismatched_rows": [
+      {
+        "source_symbol": "TCS",
+        "series": "EQ",
+        "open_official": 4168.0,
+        "high_official": 4191.35,
+        "low_official": 4140.05,
+        "close_official": 4145.45,
+        "volume_official": 1822998,
+        "date": "2025-01-23",
+        "open_mcp": 4160.7,
+        "high_mcp": 4160.7,
+        "low_mcp": 4160.7,
+        "close_mcp": 4160.7,
+        "volume_mcp": 163862,
+        "official_delivery_close": 4145.45,
+        "official_delivery_volume": 1822998,
+        "final_archive_corroborated_by_official_delivery_report": true
+      }
+    ]
+  },
+  "index_archive_vs_mcp": {
+    "overlap": 534,
+    "close_mismatches": 0
+  }
+}

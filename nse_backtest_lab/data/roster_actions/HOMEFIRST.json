@@ -1,0 +1,32 @@
+{
+  "symbol": "HOMEFIRST",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2023-05-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3.40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5.20 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

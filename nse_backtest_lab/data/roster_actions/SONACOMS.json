@@ -1,0 +1,68 @@
+{
+  "symbol": "SONACOMS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-02-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 0.77 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-06-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 0.77 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.28 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.53 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.53 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.53 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-01-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.80 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "official_roster": 500,
+  "daily_price_sessions_compiled": 1241,
+  "daily_exchange_sessions": 1241,
+  "archive_rows_compiled": 596038,
+  "archive_identity_categories": {
+    "CURRENT_TICKER_AND_ISIN_AGREE": 516761,
+    "HISTORICAL_ISIN_OR_SECONDARY_SECURITY_REVIEW": 61725,
+    "HISTORICAL_TICKER_REVIEW": 17552
+  },
+  "corporate_lookup_status": {
+    "PARSED": 458,
+    "REVIEW_REQUIRED": 42
+  },
+  "delivery_files_in_checkpoint": 181,
+  "benchmarks": [
+    "Nifty 500",
+    "Nifty500 Equal Weight"
+  ],
+  "full_universe_strategy_ranking": "NOT_PRODUCED"
+}

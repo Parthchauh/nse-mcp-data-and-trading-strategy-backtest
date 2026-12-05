@@ -1,0 +1,44 @@
+{
+  "symbol": "SIEMENS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-01-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-01-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-01-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-01-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 12 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-04-07",
+      "actionType": "OTHER",
+      "purpose": "Demerger",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 18 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

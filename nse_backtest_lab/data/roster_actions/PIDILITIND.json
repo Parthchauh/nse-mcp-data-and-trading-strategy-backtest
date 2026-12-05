@@ -1,0 +1,68 @@
+{
+  "symbol": "PIDILITIND",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-07-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10  Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-26",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-27",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 11 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 16 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-24",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Special Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-23",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2026-07-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 11.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

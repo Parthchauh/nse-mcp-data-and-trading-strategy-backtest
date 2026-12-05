@@ -1,0 +1,128 @@
+{
+  "symbol": "EMBASSY",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 20,
+  "actions": [
+    {
+      "exDate": "2022-02-04",
+      "actionType": "OTHER",
+      "purpose": "Distribution",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-05-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interest Amount - Rs 0.70 Per Unit/ Dividend - Rs 2.25 Per Unit/Proceeds Of Amortization - Rs 2.31 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.83 Per Unit/Interest Amount - Rs 0.65 Per Unit/Repayment Of Spv Debt - Rs 1.85 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-10-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.20 Per Unit/Interest Amount - Re 0.86 Per Unit/Repayment Of Spv Debt - Rs 2.40 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.23 Per Unit/Interst Amount - Re 0.69 Per Unit/Proceeds Of Amortization - Rs 2.39 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.81 Per Unit/Interst Amount - Re 0.86 Per Unit/Repayment Of Spv Level Debt - Rs 1.94 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interst Amount - Re 0.69 Per Unit/Dividend - Rs 2.38 Per Unit/ Repayment Of Spv Level Debt - Rs 2.30 Per Unit/ Other Income - Re 0.01 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 5.53 Per Unit Consists Of Interst Amount - Rs 1.21 Per Unit/Dividend - Rs 2.30 Per Unit/ Repayment Of Spv Level Debt - Rs 2.02 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 5.20 Per Unit Consists Of Interst Amount - Rs 1.28 Per Unit/Dividend - Rs 1.54 Per Unit/ Repayment Of Spv Level Debt - Rs 2.38 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 5.22 Per Unit Consists Of Interst Amount - Rs 1.35 Per Unit/Dividend - Rs 1.04 Per Unit/ Repayment Of Spv Level Debt - Rs 2.83 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 5.60 Per Unit Consists Of Interst Amount - Re 0.85 Per Unit/Dividend - Rs 1.56 Per Unit/ Repayment Of Debt - Rs 3.19 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-10-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 5.83 Per Unit Consists Of Interst Amount - Re 0.93 Per Unit/Dividend - Rs 1.25 Per Unit/ Repayment Of Debt - Rs 3.65 Per Unit",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-01-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 5.90 Per Unit Comprises Of Re 0.52 Per Unit As Interest And Rs 3.01 Per Unit As Repayment Of Spv Level Debt And Rs 2.37 As Dividend",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 5.68 Per Unit Comprises Of Re 0.27 Per Unit As Interest And Rs 3.71 Per Unit As Repayment Of Spv Level Debt And Rs 1.70 As Dividend",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 5.80 Per Unit Comprises Of Re 0.18 Per Unit As Interest/ Rs 2.01 Per Unit As Dividend & Rs 3.61 Per Unit As Repayment Of Spv Level Debt",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 6.51 Per Unit Comprises Of Re 0.66 Per Unit As Interest/ Rs 1.97 Per Unit As Dividend & Rs 3.88 Per Unit As Repayment Of Spv Level Debt",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 6.47 Per Unit Consisting Of Re 0.66 Per Unit As Interest/ Re 0.71 Per Unit As Dividend/ Rs 5.10 Per Unit As Repayment Of Spv Level Debt",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-04-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 6.50 Per Unit Consisting Of Re 0.14 Per Unit As Interest/ Rs 1.39 Per Unit As Dividend/ Rs 4.97 Per Unit As Repayment Of Spv Level Debt",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 6.31 Per Unit Consisting Of Re 0.37 Per Unit As Interest/ Re 0.80 Per Unit As Dividend/ Rs 5.14 Per Unit As Repayment Of Spv Level Debt",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Distribution - Rs 7.07 Per Unit Consisting Of Re 0.14 Per Unit As Interest/ Re 0.86 Per Unit As Dividend/ Rs 6.07 Per Unit As Repayment Of Spv Level Debt",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "symbol": "TIMKEN",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-08-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 36 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

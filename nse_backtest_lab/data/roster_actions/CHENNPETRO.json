@@ -1,0 +1,50 @@
+{
+  "symbol": "CHENNPETRO",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-08-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 27 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 55 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-04-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 8 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 54 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "symbol": "OFSS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 9,
+  "actions": [
+    {
+      "exDate": "2022-05-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 190 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-26",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  225 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-20",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 240 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-18",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 265 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 130 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 270 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

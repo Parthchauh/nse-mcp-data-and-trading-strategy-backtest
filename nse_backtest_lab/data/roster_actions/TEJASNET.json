@@ -1,0 +1,32 @@
+{
+  "symbol": "TEJASNET",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2022-07-15",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-12",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-20",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

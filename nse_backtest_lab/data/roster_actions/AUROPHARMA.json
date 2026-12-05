@@ -1,0 +1,80 @@
+{
+  "symbol": "AUROPHARMA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 12,
+  "actions": [
+    {
+      "exDate": "2022-02-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-06-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-27",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-22",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-30",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-26",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-04-17",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

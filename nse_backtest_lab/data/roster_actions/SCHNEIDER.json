@@ -1,0 +1,26 @@
+{
+  "symbol": "SCHNEIDER",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2022-08-29",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-07",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-27",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

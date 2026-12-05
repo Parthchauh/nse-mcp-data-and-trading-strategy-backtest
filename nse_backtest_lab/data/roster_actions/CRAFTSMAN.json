@@ -1,0 +1,38 @@
+{
+  "symbol": "CRAFTSMAN",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-06-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 3.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 11.25  Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 11.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs. 11.25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

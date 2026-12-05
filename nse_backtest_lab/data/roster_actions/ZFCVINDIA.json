@@ -1,0 +1,44 @@
+{
+  "symbol": "ZFCVINDIA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-07-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 12 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 13 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 17 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 19 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-24",
+      "actionType": "BONUS",
+      "purpose": "Bonus 5:1",
+      "adjustmentFactor": 0.1667
+    },
+    {
+      "exDate": "2026-07-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

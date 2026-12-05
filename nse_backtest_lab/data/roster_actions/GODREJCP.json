@@ -1,0 +1,80 @@
+{
+  "symbol": "GODREJCP",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 12,
+  "actions": [
+    {
+      "exDate": "2023-11-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-10-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-01-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

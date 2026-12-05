@@ -1,0 +1,38 @@
+{
+  "symbol": "TMPV",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2023-07-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3 Per Share & Special Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-10-14",
+      "actionType": "OTHER",
+      "purpose": "Demerger",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

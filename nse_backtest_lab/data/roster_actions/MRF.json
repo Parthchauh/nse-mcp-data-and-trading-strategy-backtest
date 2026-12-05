@@ -1,0 +1,98 @@
+{
+  "symbol": "MRF",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 15,
+  "actions": [
+    {
+      "exDate": "2022-02-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  144 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-11-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 169 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 194 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 229 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 229 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

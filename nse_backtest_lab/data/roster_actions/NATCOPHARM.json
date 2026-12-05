@@ -1,0 +1,122 @@
+{
+  "symbol": "NATCOPHARM",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 19,
+  "actions": [
+    {
+      "exDate": "2022-02-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-08-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  3.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-23",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-11-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-25",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-25",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-01",
+      "actionType": "OTHER",
+      "purpose": "Rights 2:21 @ Premium Rs 748/-",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

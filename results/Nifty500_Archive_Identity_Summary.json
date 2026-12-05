@@ -1,0 +1,10 @@
+{
+  "required_sessions": 1241,
+  "files": 1241,
+  "archive_rows": 596038,
+  "identity_counts": {
+    "CURRENT_TICKER_AND_ISIN_AGREE": 516761,
+    "HISTORICAL_ISIN_OR_SECONDARY_SECURITY_REVIEW": 61725,
+    "HISTORICAL_TICKER_REVIEW": 17552
+  }
+}

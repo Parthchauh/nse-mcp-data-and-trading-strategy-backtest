@@ -1,0 +1,92 @@
+{
+  "symbol": "LTFOODS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 14,
+  "actions": [
+    {
+      "exDate": "2022-02-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-21",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-11-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Interimdividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

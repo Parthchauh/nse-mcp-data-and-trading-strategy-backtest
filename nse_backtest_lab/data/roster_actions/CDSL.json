@@ -1,0 +1,44 @@
+{
+  "symbol": "CDSL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-09-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 16 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 19/ Special Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-23",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2025-08-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 12.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 12.75 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "symbol": "MANKIND",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2025-08-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1  Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

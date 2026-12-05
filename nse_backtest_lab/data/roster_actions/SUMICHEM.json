@@ -1,0 +1,44 @@
+{
+  "symbol": "SUMICHEM",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-07-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Special Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.90 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.30 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

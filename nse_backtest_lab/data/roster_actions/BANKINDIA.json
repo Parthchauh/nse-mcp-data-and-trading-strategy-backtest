@@ -1,0 +1,38 @@
+{
+  "symbol": "BANKINDIA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-07-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 2.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4.05 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4.65 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

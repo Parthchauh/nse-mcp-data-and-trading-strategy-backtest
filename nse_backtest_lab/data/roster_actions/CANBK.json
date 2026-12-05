@@ -1,0 +1,50 @@
+{
+  "symbol": "CANBK",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-06-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6.5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-06-15",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs12 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-15",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+      "adjustmentFactor": 0.2
+    },
+    {
+      "exDate": "2024-06-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3.22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4.20 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

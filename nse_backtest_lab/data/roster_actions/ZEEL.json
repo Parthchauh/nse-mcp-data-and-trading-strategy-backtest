@@ -1,0 +1,116 @@
+{
+  "symbol": "ZEEL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-09-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.43 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-25",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    }
+  ],
+  "source_windows": [
+    {
+      "symbol": "ZEEL",
+      "from": "2021-12-06",
+      "to": "2021-12-31",
+      "count": 0,
+      "actions": []
+    },
+    {
+      "symbol": "ZEEL",
+      "from": "2022-01-01",
+      "to": "2022-12-31",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2022-09-15",
+          "actionType": "DIVIDEND",
+          "purpose": "Annual General Meeting/Dividend - Rs 3 Per Share",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "ZEEL",
+      "from": "2023-01-01",
+      "to": "2023-12-31",
+      "count": 0,
+      "actions": []
+    },
+    {
+      "symbol": "ZEEL",
+      "from": "2024-01-01",
+      "to": "2024-12-31",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2024-11-08",
+          "actionType": "DIVIDEND",
+          "purpose": "Dividend - Re 1 Per Share",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "ZEEL",
+      "from": "2025-01-01",
+      "to": "2025-12-31",
+      "count": 1,
+      "actions": [
+        {
+          "exDate": "2025-08-29",
+          "actionType": "DIVIDEND",
+          "purpose": "Dividend - Rs 2.43 Per Share",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "ZEEL",
+      "from": "2026-01-01",
+      "to": "2026-12-04",
+      "count": 2,
+      "actions": [
+        {
+          "exDate": "2026-09-10",
+          "actionType": "DIVIDEND",
+          "purpose": "Dividend - Rs 2 Per Share",
+          "adjustmentFactor": 1.0
+        },
+        {
+          "exDate": "2026-11-25",
+          "actionType": "OTHER",
+          "purpose": "Buy Back",
+          "adjustmentFactor": 1.0
+        }
+      ]
+    }
+  ]
+}

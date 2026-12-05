@@ -1,0 +1,68 @@
+{
+  "symbol": "CANFINHOME",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2021-12-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-08-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-12-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-12-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-12-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-12-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

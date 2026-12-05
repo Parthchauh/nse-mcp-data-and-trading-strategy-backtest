@@ -1,0 +1,50 @@
+{
+  "symbol": "ATUL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-07-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-11-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Special Interim Dividend - Rs 7.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-20",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 30 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

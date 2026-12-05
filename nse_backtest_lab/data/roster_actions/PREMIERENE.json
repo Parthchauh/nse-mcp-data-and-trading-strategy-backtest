@@ -1,0 +1,38 @@
+{
+  "symbol": "PREMIERENE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2025-02-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

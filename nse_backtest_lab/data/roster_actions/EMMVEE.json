@@ -1,0 +1,14 @@
+{
+  "symbol": "EMMVEE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2026-09-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Sh",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

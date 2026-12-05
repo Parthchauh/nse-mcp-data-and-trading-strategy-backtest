@@ -1,0 +1,26 @@
+{
+  "symbol": "ICICIAMC",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2026-01-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 14.85 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 12.40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 30 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

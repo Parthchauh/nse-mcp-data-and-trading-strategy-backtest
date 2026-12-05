@@ -1,0 +1,38 @@
+{
+  "symbol": "SBILIFE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-03-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-03-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-03-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-03-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-03-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.70 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

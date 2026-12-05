@@ -1,0 +1,20 @@
+{
+  "symbol": "IREDA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 2,
+  "actions": [
+    {
+      "exDate": "2026-04-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.75 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

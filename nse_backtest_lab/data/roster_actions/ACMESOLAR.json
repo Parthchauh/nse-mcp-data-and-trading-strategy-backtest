@@ -1,0 +1,20 @@
+{
+  "symbol": "ACMESOLAR",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 2,
+  "actions": [
+    {
+      "exDate": "2025-05-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.20 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

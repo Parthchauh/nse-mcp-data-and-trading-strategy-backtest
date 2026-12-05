@@ -1,0 +1,44 @@
+{
+  "symbol": "COHANCE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-02-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share/ Special Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-05-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share/Special Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-08-11",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share/Special Dividend- Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-12-12",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-06",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

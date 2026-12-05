@@ -1,0 +1,50 @@
+{
+  "symbol": "HDFCBANK",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-05-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 15.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 19 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 19.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Special Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-26",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2026-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 13 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

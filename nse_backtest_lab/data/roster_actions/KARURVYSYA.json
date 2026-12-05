@@ -1,0 +1,44 @@
+{
+  "symbol": "KARURVYSYA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-07-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 1.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-26",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:5",
+      "adjustmentFactor": 0.8333
+    },
+    {
+      "exDate": "2026-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.60 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

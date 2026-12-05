@@ -1,0 +1,38 @@
+{
+  "symbol": "THERMAX",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-07-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 9 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 12 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 14 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 14 Per Share/Special Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

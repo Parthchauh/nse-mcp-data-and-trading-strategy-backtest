@@ -1,0 +1,80 @@
+{
+  "symbol": "SHYAMMETL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 12,
+  "actions": [
+    {
+      "exDate": "2022-02-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-08-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 2.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-14",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-30",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.70 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

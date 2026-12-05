@@ -1,0 +1,74 @@
+{
+  "symbol": "ASTRAL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 11,
+  "actions": [
+    {
+      "exDate": "2022-08-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-11-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-03-14",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:3",
+      "adjustmentFactor": 0.75
+    },
+    {
+      "exDate": "2023-08-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-10-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "symbol": "GICRE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2023-09-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 13.25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

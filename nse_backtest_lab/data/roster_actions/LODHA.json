@@ -1,0 +1,50 @@
+{
+  "symbol": "LODHA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-08-02",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-31",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2023-09-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-08",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4.25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

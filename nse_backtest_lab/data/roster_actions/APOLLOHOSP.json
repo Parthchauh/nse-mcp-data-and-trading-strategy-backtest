@@ -1,0 +1,62 @@
+{
+  "symbol": "APOLLOHOSP",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 9,
+  "actions": [
+    {
+      "exDate": "2022-08-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 11.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 9 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  6 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 9 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 10 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Sh",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

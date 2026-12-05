@@ -1,0 +1,14 @@
+{
+  "symbol": "NYKAA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2022-11-10",
+      "actionType": "BONUS",
+      "purpose": "Bonus 5:1",
+      "adjustmentFactor": 0.1667
+    }
+  ]
+}

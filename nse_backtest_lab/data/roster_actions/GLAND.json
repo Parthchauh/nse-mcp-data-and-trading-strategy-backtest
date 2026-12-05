@@ -1,0 +1,26 @@
+{
+  "symbol": "GLAND",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2024-08-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 18 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 20 Per Sh",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "symbol": "UNOMINDA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 12,
+  "actions": [
+    {
+      "exDate": "2022-02-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-07",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2022-09-08",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  0.65 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.35 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.90 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.75 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

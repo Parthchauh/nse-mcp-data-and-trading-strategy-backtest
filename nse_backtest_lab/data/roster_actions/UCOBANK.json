@@ -1,0 +1,38 @@
+{
+  "symbol": "UCOBANK",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-06-16",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-08",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.28 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 0.39 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.44 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

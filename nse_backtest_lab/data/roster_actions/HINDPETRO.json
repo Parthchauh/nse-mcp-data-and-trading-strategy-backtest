@@ -1,0 +1,50 @@
+{
+  "symbol": "HINDPETRO",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-08-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 14 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-21",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:2",
+      "adjustmentFactor": 0.6667
+    },
+    {
+      "exDate": "2024-08-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 11 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 19.25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

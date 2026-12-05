@@ -1,0 +1,21 @@
+{
+  "start": "2021-12-06",
+  "end": "2026-12-04",
+  "evaluation_start": "2025-01-01",
+  "capital": 1000000,
+  "risk_fraction": 0.0025,
+  "base_fee_slip_bps": [
+    15,
+    10
+  ],
+  "stress_fee_slip_bps": [
+    30,
+    20
+  ],
+  "mode": "source-exact; partial setup audit only",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "pandas": "2.3.3",
+  "numpy": "2.3.5",
+  "script_sha256": "077a85414bffafd81d63869e36420d5f8e2c3111366a133f9a0040b910e5de2f",
+  "additional_delivery_sha256": "ae929542afcb6008e41a2e6ee17ea31a6b8e56861c5c3873ad244a489fba7e95"
+}

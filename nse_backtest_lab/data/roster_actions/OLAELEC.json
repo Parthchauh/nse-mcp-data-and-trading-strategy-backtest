@@ -1,0 +1,14 @@
+{
+  "symbol": "OLAELEC",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2026-10-13",
+      "actionType": "OTHER",
+      "purpose": "Rights 2:25 @ Premium Rs 17/-",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

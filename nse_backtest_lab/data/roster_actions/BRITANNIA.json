@@ -1,0 +1,44 @@
+{
+  "symbol": "BRITANNIA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-06-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 56.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-04-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 72 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-08-21",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/ Dividend - Rs 73.5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 90.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

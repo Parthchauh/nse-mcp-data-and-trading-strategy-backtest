@@ -1,0 +1,44 @@
+{
+  "symbol": "HINDCOPPER",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-09-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 1.16 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.92 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.92 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.46 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.86 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "symbol": "ESCORTS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 18 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 18 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Special Dividend - Rs 18 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 33 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "symbol": "IGIL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2025-02-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.44 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.55 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

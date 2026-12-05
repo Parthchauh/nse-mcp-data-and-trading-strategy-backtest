@@ -1,0 +1,32 @@
+{
+  "symbol": "SUZLON",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2022-09-21",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-10-03",
+      "actionType": "OTHER",
+      "purpose": "Rights 5:21 @ Premium Rs 3/-",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-20",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-03",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

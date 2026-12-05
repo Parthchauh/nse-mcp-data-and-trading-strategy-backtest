@@ -1,0 +1,98 @@
+{
+  "symbol": "NESTLEIND",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 15,
+  "actions": [
+    {
+      "exDate": "2022-04-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 25 Per Sh/Dividend - Rs 65 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-10-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 120 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-04-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  27 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-04-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Final Dividend - Rs 75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 140 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-01-05",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs10/- Per Share To Re 1/- Per Share",
+      "adjustmentFactor": 0.1
+    },
+    {
+      "exDate": "2024-02-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 14.25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-08",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2026-02-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Special Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

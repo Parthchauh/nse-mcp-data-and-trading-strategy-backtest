@@ -1,0 +1,44 @@
+{
+  "symbol": "HDFCAMC",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-06-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 42 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 48 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 90 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-26",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2026-06-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 54 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

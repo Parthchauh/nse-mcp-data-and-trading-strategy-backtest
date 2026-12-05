@@ -1,0 +1,26 @@
+{
+  "symbol": "JSWINFRA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2024-07-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.55 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.90 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

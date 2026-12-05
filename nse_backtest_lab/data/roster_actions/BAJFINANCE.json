@@ -1,0 +1,56 @@
+{
+  "symbol": "BAJFINANCE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 8,
+  "actions": [
+    {
+      "exDate": "2022-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 36 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Special Dividend - Rs 12 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 44 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-16",
+      "actionType": "BONUS",
+      "purpose": "Bonus 4:1",
+      "adjustmentFactor": 0.2
+    },
+    {
+      "exDate": "2025-06-16",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2026-06-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

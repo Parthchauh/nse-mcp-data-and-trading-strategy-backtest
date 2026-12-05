@@ -1,0 +1,104 @@
+{
+  "symbol": "BEML",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 16,
+  "actions": [
+    {
+      "exDate": "2022-02-17",
+      "actionType": "OTHER",
+      "purpose": "Extra Ordinary General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-03-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-08",
+      "actionType": "OTHER",
+      "purpose": "Demerger",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-20",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 15.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-03",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2026-02-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 2.30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 12.28 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "symbol": "JBMA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-02-21",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share",
+      "adjustmentFactor": 0.4
+    },
+    {
+      "exDate": "2022-09-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 1.30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-01-31",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2025-08-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 0.85 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.85 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

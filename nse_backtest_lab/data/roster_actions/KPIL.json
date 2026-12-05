@@ -1,0 +1,38 @@
+{
+  "symbol": "KPIL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-07-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 9 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 11 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

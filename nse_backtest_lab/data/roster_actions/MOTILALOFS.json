@@ -1,0 +1,62 @@
+{
+  "symbol": "MOTILALOFS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 9,
+  "actions": [
+    {
+      "exDate": "2022-02-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-05-26",
+      "actionType": "OTHER",
+      "purpose": "Buyback",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 14 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-10",
+      "actionType": "BONUS",
+      "purpose": "Bonus 3:1",
+      "adjustmentFactor": 0.25
+    },
+    {
+      "exDate": "2025-01-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-01-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 6 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

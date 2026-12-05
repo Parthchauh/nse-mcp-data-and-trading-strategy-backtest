@@ -1,0 +1,74 @@
+{
+  "symbol": "PERSISTENT",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 11,
+  "actions": [
+    {
+      "exDate": "2022-01-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 11 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-01-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 28 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 12 Per Share/ Special Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-01-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 32 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-03-28",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2024-07-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-01-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-01-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 18 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

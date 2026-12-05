@@ -1,0 +1,50 @@
+{
+  "symbol": "TRENT",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 7,
+  "actions": [
+    {
+      "exDate": "2022-02-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 0.60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-05-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend- Rs 1.1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-04",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:2",
+      "adjustmentFactor": 0.6667
+    },
+    {
+      "exDate": "2026-06-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

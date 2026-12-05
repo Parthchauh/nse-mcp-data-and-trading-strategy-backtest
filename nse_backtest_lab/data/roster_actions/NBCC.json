@@ -1,0 +1,80 @@
+{
+  "symbol": "NBCC",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 12,
+  "actions": [
+    {
+      "exDate": "2022-09-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.54 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.63 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-10-07",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:2",
+      "adjustmentFactor": 0.6667
+    },
+    {
+      "exDate": "2025-02-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.53 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.21 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-29",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.14 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.21 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.12 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-28",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.46 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.25 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

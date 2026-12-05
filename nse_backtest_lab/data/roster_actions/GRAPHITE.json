@@ -1,0 +1,38 @@
+{
+  "symbol": "GRAPHITE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 11 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 11 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 7 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

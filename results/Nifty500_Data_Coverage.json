@@ -1,0 +1,16 @@
+{
+  "equity_files_retrieved": 1241,
+  "equity_files_requested": 1241,
+  "daily_index_files_retrieved": 72,
+  "benchmark_sessions_matched": 1241,
+  "archive_filtered_rows": 596038,
+  "roster_symbols_observed": 500,
+  "roster_symbols_observed_eq": 497,
+  "corporate_actions_status_counts": {
+    "RESPONSE_SAVED": 335,
+    "NEEDS_REVIEW": 165
+  },
+  "first_completed_equity_file": "2021-12-06",
+  "last_completed_equity_file": "2026-12-04",
+  "files_missing": []
+}

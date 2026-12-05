@@ -1,0 +1,38 @@
+{
+  "symbol": "ULTRACEMCO",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-08-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 38 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  38 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 77.50 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-30",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 240 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

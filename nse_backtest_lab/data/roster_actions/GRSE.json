@@ -1,0 +1,74 @@
+{
+  "symbol": "GRSE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 11,
+  "actions": [
+    {
+      "exDate": "2022-02-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 4.95 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  0.85 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7.92 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 1.44 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 8.95 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 4.90 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.75 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 7.15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 6.70 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

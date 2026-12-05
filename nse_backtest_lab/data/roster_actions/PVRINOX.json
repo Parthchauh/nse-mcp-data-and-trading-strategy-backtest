@@ -1,0 +1,14 @@
+{
+  "symbol": "PVRINOX",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2026-09-04",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "symbol": "CREDITACC",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2024-07-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

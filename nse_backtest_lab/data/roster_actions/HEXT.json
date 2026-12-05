@@ -1,0 +1,32 @@
+{
+  "symbol": "HEXT",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2025-04-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-10-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-05-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 8.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-10-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 9.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

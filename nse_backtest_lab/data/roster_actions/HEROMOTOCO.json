@@ -1,0 +1,68 @@
+{
+  "symbol": "HEROMOTOCO",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-02-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  35 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs  65 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  35 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 75 Per Share/ Special Dividend - Rs 25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 100 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 65 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 110 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 75 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

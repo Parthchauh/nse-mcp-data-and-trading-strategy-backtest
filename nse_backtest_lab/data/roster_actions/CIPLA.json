@@ -1,0 +1,38 @@
+{
+  "symbol": "CIPLA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-08-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-07-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-08-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 13 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 13 Per Share/Special Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 13 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

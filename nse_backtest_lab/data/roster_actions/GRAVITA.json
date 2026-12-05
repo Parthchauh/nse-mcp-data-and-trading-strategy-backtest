@@ -1,0 +1,56 @@
+{
+  "symbol": "GRAVITA",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 8,
+  "actions": [
+    {
+      "exDate": "2022-02-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 3 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-21",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-04",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs.4.35  Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 5.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-11",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 6.35 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs   7.70 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

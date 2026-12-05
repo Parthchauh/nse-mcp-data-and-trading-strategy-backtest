@@ -1,0 +1,68 @@
+{
+  "symbol": "SHREECEM",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-02-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 45 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-07-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 45 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs   45 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 55 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 55 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-07-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-03",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 70 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "symbol": "DOMS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 3,
+  "actions": [
+    {
+      "exDate": "2024-09-13",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3.15 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3.65 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

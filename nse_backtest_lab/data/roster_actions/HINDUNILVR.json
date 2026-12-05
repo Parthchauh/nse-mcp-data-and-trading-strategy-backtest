@@ -1,0 +1,74 @@
+{
+  "symbol": "HINDUNILVR",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 11,
+  "actions": [
+    {
+      "exDate": "2022-06-15",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  19 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-11-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 17 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 18 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-14",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 24 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 19 Per Share/Special Dividend - Rs 10 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 24 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-11-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 19 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-12-05",
+      "actionType": "OTHER",
+      "purpose": "Demerger",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-23",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-11-12",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 19 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

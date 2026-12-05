@@ -1,0 +1,44 @@
+{
+  "symbol": "TATACOMM",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 6,
+  "actions": [
+    {
+      "exDate": "2022-06-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 20.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs  21 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-01",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-07-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 16.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 25 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 17.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

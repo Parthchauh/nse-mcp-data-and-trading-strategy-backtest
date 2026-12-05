@@ -1,0 +1,38 @@
+{
+  "symbol": "APLAPOLLO",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-09-02",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 3.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-22",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 5.75 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 8.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

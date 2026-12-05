@@ -1,0 +1,56 @@
+{
+  "symbol": "INDIAMART",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 8,
+  "actions": [
+    {
+      "exDate": "2022-05-10",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-01",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-05-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-06-21",
+      "actionType": "BONUS",
+      "purpose": "Bonus 1:1",
+      "adjustmentFactor": 0.5
+    },
+    {
+      "exDate": "2023-08-25",
+      "actionType": "OTHER",
+      "purpose": "Buy Back",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-06-07",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-06-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 30 Per Share/Special Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-06-19",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 30 Per Share/ Special Dividend - Rs 30 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "symbol": "GILLETTE",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-02-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 33 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-11-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 36 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-09",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 35 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-11-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 45 Per Share & Special Dividend - Rs 40 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-11-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 45 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 65 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-08-26",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 47 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 120 Per Share/Special Dividend - Rs 60 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-08-24",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 60 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

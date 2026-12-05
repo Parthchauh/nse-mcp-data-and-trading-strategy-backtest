@@ -1,0 +1,14 @@
+{
+  "symbol": "KIMS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2024-09-13",
+      "actionType": "SPLIT",
+      "purpose": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+      "adjustmentFactor": 0.2
+    }
+  ]
+}

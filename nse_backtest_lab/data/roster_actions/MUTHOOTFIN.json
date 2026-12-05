@@ -1,0 +1,56 @@
+{
+  "symbol": "MUTHOOTFIN",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 8,
+  "actions": [
+    {
+      "exDate": "2022-04-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-08-22",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-04-18",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 22 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-21",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-05-31",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 24 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-20",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-04-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 26 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-04-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 30 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

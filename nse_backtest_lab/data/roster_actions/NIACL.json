@@ -1,0 +1,38 @@
+{
+  "symbol": "NIACL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 5,
+  "actions": [
+    {
+      "exDate": "2022-08-25",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 0.30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.93 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-06",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 2.06 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-04",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-07-10",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.50 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

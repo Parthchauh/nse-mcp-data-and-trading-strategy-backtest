@@ -1,0 +1,32 @@
+{
+  "symbol": "AIIL",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 4,
+  "actions": [
+    {
+      "exDate": "2024-09-20",
+      "actionType": "OTHER",
+      "purpose": "Annual General Meeting",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-03-27",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-05-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Re 0.50 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-01-13",
+      "actionType": "BONUS",
+      "purpose": "Bonus 4:1",
+      "adjustmentFactor": 0.2
+    }
+  ]
+}

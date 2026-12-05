@@ -1,0 +1,68 @@
+{
+  "symbol": "IRCON",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 10,
+  "actions": [
+    {
+      "exDate": "2022-02-21",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 0.70 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2022-09-08",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Re 0.65 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-02-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2023-09-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 1.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-02-16",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.80 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2024-09-05",
+      "actionType": "DIVIDEND",
+      "purpose": "Annual General Meeting/Dividend - Rs 1.30 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-02-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.65 Per Sh",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2025-09-11",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 1 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-02-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Interim Dividend - Rs 1.20 Per Share",
+      "adjustmentFactor": 1.0
+    },
+    {
+      "exDate": "2026-09-17",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Re 0.70 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}

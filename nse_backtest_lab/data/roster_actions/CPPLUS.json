@@ -1,0 +1,14 @@
+{
+  "symbol": "CPPLUS",
+  "from": "2021-12-06",
+  "to": "2026-12-04",
+  "count": 1,
+  "actions": [
+    {
+      "exDate": "2026-07-20",
+      "actionType": "DIVIDEND",
+      "purpose": "Dividend - Rs 1.64 Per Share",
+      "adjustmentFactor": 1.0
+    }
+  ]
+}
