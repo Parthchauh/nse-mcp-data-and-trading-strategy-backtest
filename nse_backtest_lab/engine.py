@@ -235,7 +235,7 @@ def run_backtest(
     else:
         by_symbol["trail_floor"] = np.nan
     data = by_symbol.sort_values(["date", "instrument"]).reset_index(drop=True)
-    groups = data.groupby("date", sort=False).indices
+    bar_rows = pd.Series(data.index, index=pd.MultiIndex.from_frame(data[["date", "instrument"]]))
 
     plans = signals.copy()
     if plans.empty:
@@ -311,8 +311,16 @@ def run_backtest(
               fee=exit_fee, ambiguous_fill=ambiguous)
 
     for day_i, day in enumerate(calendar):
-        indices = groups.get(day, np.empty(0, dtype=int))
-        rows = {row["instrument"]: row for row in data.iloc[indices].to_dict("records")}
+        # Only open positions, pending orders and today's closing signals can
+        # consume a quote. Earlier marks are retained for missing held bars.
+        wanted = set(positions) | set(pending)
+        wanted.update(plan["instrument"] for plan in plans_by_day.get(day, ()))
+        if wanted:
+            keys = pd.MultiIndex.from_tuples((day, symbol) for symbol in sorted(wanted))
+            indices = bar_rows.reindex(keys).dropna().astype(int).to_numpy()
+            rows = {row["instrument"]: row for row in data.iloc[indices].to_dict("records")}
+        else:
+            rows = {}
         # Corporate actions apply before ex-date trading. Only overnight owners
         # receive dividends; new ex-date purchases do not.
         for action in actions_by_day.get(day, []):

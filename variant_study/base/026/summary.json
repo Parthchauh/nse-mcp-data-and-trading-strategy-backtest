@@ -1,0 +1,18 @@
+{
+  "strategy_id": "026",
+  "case": "base",
+  "status": "simulated",
+  "signals": 3773,
+  "closed_trades": 946,
+  "stocks_traded": 333,
+  "wins": 326,
+  "losses": 620,
+  "max_drawdown_pct": 23.297134876208837,
+  "net_expectancy_r": -0.0878760327526948,
+  "reward_to_risk": 1.6571707578689001,
+  "cagr_pct": -3.936586086671079,
+  "avg_exposure_pct": 27.788004134938433,
+  "final_equity": 818271.694532727,
+  "ambiguity_count": 66,
+  "stale_sessions": 0
+}

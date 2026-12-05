@@ -1,0 +1,18 @@
+{
+  "strategy_id": "107",
+  "case": "base",
+  "status": "simulated",
+  "signals": 2004,
+  "closed_trades": 755,
+  "stocks_traded": 315,
+  "wins": 237,
+  "losses": 518,
+  "max_drawdown_pct": 29.86428643659026,
+  "net_expectancy_r": -0.1934009092916797,
+  "reward_to_risk": 1.612682617158671,
+  "cagr_pct": -6.395614730033216,
+  "avg_exposure_pct": 21.5002115416648,
+  "final_equity": 718882.3111803108,
+  "ambiguity_count": 70,
+  "stale_sessions": 0
+}

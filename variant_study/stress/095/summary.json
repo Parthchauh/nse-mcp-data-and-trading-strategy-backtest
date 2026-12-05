@@ -1,0 +1,18 @@
+{
+  "strategy_id": "095",
+  "case": "stress",
+  "status": "simulated",
+  "signals": 16695,
+  "closed_trades": 1311,
+  "stocks_traded": 345,
+  "wins": 430,
+  "losses": 881,
+  "max_drawdown_pct": 54.900631301505534,
+  "net_expectancy_r": -0.2471921471860346,
+  "reward_to_risk": 1.3921279196245344,
+  "cagr_pct": -14.102216419695113,
+  "avg_exposure_pct": 37.50113007129469,
+  "final_equity": 468076.1051690032,
+  "ambiguity_count": 51,
+  "stale_sessions": 0
+}

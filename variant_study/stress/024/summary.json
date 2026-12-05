@@ -1,0 +1,18 @@
+{
+  "strategy_id": "024",
+  "case": "stress",
+  "status": "simulated",
+  "signals": 25036,
+  "closed_trades": 1499,
+  "stocks_traded": 348,
+  "wins": 456,
+  "losses": 1043,
+  "max_drawdown_pct": 70.6471441839513,
+  "net_expectancy_r": -0.3550595326671543,
+  "reward_to_risk": 1.3311708745725734,
+  "cagr_pct": -21.726620855615064,
+  "avg_exposure_pct": 38.25284810481308,
+  "final_equity": 294256.30053047923,
+  "ambiguity_count": 133,
+  "stale_sessions": 0
+}
