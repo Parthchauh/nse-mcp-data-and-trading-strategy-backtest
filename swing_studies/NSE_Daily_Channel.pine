@@ -1,0 +1,23 @@
+//@version=6
+indicator("NSE daily channel | paper signals", overlay=true)
+useGate = input.bool(false, "Require external breadth gate (1 = good, 0 = weak)")
+gate = input.source(close, "External 0/1 breadth plot")
+useLiquidity = input.bool(true, "Approximate INR 10 crore liquidity filter")
+top = ta.highest(high[1], 20)
+bottom = ta.lowest(low[1], 10)
+turnover = ta.median(close[1] * volume[1], 20)
+crossed = ta.crossover(close, top)
+var bool holding = false
+confirmed = timeframe.isdaily and timeframe.multiplier == 1 and barstate.isconfirmed
+b = confirmed and not holding and crossed and (not useLiquidity or turnover >= 100000000) and (not useGate or gate == 1)
+s = confirmed and holding and close < bottom
+if b
+    holding := true
+if s
+    holding := false
+plot(top, "Prior 20-session high", color=color.teal)
+plot(bottom, "Prior 10-session low", color=color.orange)
+plotshape(b, "Buy decision", shape.labelup, location.belowbar, color=color.teal, text="B", textcolor=color.white)
+plotshape(s, "Exit decision", shape.labeldown, location.abovebar, color=color.red, text="S", textcolor=color.white)
+alertcondition(b, "Channel buy", "{{ticker}} daily channel buy confirmed. Model entry next open.")
+alertcondition(s, "Channel exit", "{{ticker}} daily channel exit confirmed. Model exit next open.")

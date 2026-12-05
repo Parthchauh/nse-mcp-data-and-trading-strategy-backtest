@@ -1,0 +1,48 @@
+//@version=6
+indicator("NSE Quant Swing | three methods", overlay=true)
+methodName = input.string("Volatility expansion", "Method", options=["Volatility expansion","Trend pullback","Oversold rebound"])
+useBreadth = input.bool(false, "Require external breadth gate")
+breadth = input.source(close, "Breadth plot (1 good, 0 weak)")
+mid = ta.ema(close,20)
+slow = ta.ema(close,30)
+fast = ta.ema(close,10)
+trend = ta.sma(close,100)
+atr = ta.sma(ta.tr(true),20)
+upper = mid + 2*atr
+z = (close-ta.sma(close,20))/ta.stdev(close,20)
+expansion = ta.crossover(close,upper) and close>trend
+pullback = fast>slow and close>trend and close[1]<fast[1] and close>fast and low[1]<=slow[1]
+rebound = close>trend and z < -1.5 and close<close[5]
+setup = methodName=="Volatility expansion" ? expansion : methodName=="Trend pullback" ? pullback : rebound
+endSignal = methodName=="Volatility expansion" ? close<mid : methodName=="Trend pullback" ? close<slow : close>=mid
+liquid = ta.median(close[1]*volume[1],20)>=100000000
+var bool held = false
+var bool pendingBuy = false
+var bool pendingSell = false
+var float stop = na
+bool buy = false
+bool sell = false
+bool decision = false
+if timeframe.isdaily and timeframe.multiplier==1 and barstate.isconfirmed
+    if held and (pendingSell or open<=stop)
+        sell := true
+        held := false
+    pendingSell := false
+    if pendingBuy and open>stop and stop>0
+        held := true
+        buy := true
+    pendingBuy := false
+    if held and low<=stop
+        sell := true
+        held := false
+    pendingSell := held and endSignal
+    decision := not held and setup and liquid and (not useBreadth or breadth==1)
+    if decision
+        pendingBuy := true
+        stop := close-2*atr
+plot(held or pendingBuy ? stop : na,"Initial stop",color=color.red,style=plot.style_linebr)
+plotshape(buy,"Model buy",shape.labelup,location.belowbar,color=color.teal,text="B",textcolor=color.white)
+plotshape(sell,"Model exit",shape.labeldown,location.abovebar,color=color.red,text="S",textcolor=color.white)
+alertcondition(decision,"Buy setup at close","{{ticker}} confirmed a buy setup for the next open.")
+alertcondition(pendingSell,"Exit decision","{{ticker}} confirmed an exit for the next open.")
+alertcondition(sell,"Model exit recorded","{{ticker}} model exit recorded on completed bar.")

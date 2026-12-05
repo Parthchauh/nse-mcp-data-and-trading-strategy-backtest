@@ -1,0 +1,92 @@
+//@version=6
+indicator("NSE Swing Calls | 029 and 116", overlay=true)
+
+string mode = input.string("116", "Variant", options=["029", "116"])
+string benchmark = input.symbol("NSE:NIFTY500", "Benchmark for 116")
+bool useLiquidity = input.bool(true, "Apply approximate INR 10 crore turnover filter")
+bool showSetup = input.bool(true, "Mark confirmed setups")
+bool dailyChart = timeframe.isdaily and timeframe.multiplier == 1
+
+marketStress() =>
+    float change = close / close[1] - 1
+    float vol = ta.stdev(change, 20, true)
+    float upper = ta.percentile_linear_interpolation(vol[1], 126, 75)
+    float event = not na(upper) and change <= -0.02 and vol >= upper ? 1.0 : 0.0
+    ta.highest(event, 3) == 1
+
+bool indexStress = request.security(benchmark, "1D", marketStress(), gaps=barmerge.gaps_on, lookahead=barmerge.lookahead_off)
+float priorLow = ta.lowest(low[1], 20)
+float averageVolume = ta.sma(volume[1], 20)
+float span = high - low
+float wick = math.min(open, close) - low
+float medianTurnover = ta.median(close[1] * volume[1], 20)
+float meanTrueRange = ta.sma(ta.tr(true), 20)
+float trailingFloor = ta.lowest(low, 10)
+
+bool supportRejection = span > 0 and low <= 1.02 * priorLow and close > open and
+     wick >= 0.60 * span and (close - low) / span >= 0.70 and volume >= 2 * averageVolume
+bool failedBreakdown = indexStress and low < priorLow and close > priorLow and close > open
+bool setup = dailyChart and barstate.isconfirmed and bar_index >= 260 and
+     (not useLiquidity or medianTurnover >= 100000000) and
+     (mode == "029" ? supportRejection : failedBreakdown)
+
+var float trigger = na
+var float stop = na
+var float target = na
+var float entry = na
+var float initialRisk = na
+var int setupBar = na
+var int entryBar = na
+var bool trailing = false
+bool buy = false
+bool sell = false
+bool armed = false
+
+if dailyChart and barstate.isconfirmed
+    if not na(setupBar)
+        if bar_index - setupBar > 3 or open <= stop or open > trigger * 1.01
+            setupBar := na
+        else if high >= trigger
+            float fill = math.max(open, trigger)
+            float risk = fill - stop
+            setupBar := na
+            if risk > 0 and risk / fill <= 0.12
+                buy := true
+                entry := fill
+                initialRisk := risk
+                target := fill + 2 * risk
+                entryBar := bar_index
+                trailing := false
+
+    if not na(entryBar)
+        bool openingExit = bar_index > entryBar and (open <= stop or bar_index - entryBar >= 20 or open >= target)
+        // Stop has precedence when both levels are touched within a daily bar.
+        sell := openingExit or low <= stop or high >= target
+        if sell
+            entryBar := na
+            entry := na
+            target := na
+        else
+            trailing := trailing or high >= entry + initialRisk
+            if trailing
+                stop := math.max(stop, trailingFloor)
+
+    if setup and na(entryBar) and na(setupBar)
+        float nextTrigger = high * 1.001
+        float nextStop = math.max(low * 0.999, nextTrigger - 1.5 * meanTrueRange)
+        if nextStop > 0 and nextStop < nextTrigger
+            armed := true
+            setupBar := bar_index
+            trigger := nextTrigger
+            stop := nextStop
+
+plotshape(showSetup and armed, title="Setup confirmed", style=shape.circle, location=location.belowbar, color=color.orange, size=size.tiny)
+plotshape(buy, title="Model buy", style=shape.labelup, location=location.belowbar, color=color.teal, text="B", textcolor=color.white)
+plotshape(sell, title="Model exit", style=shape.labeldown, location=location.abovebar, color=color.red, text="S", textcolor=color.white)
+plot(not na(setupBar) ? trigger : na, title="Pending buy trigger", color=color.orange, style=plot.style_linebr)
+plot(not na(entryBar) or not na(setupBar) ? stop : na, title="Protective stop", color=color.red, style=plot.style_linebr)
+plot(not na(entryBar) ? target : na, title="2R target", color=color.lime, style=plot.style_linebr)
+
+alertcondition(armed, "Swing setup confirmed", "{{ticker}} confirmed a swing setup on the daily close.")
+alertcondition(buy, "Model buy", "{{ticker}} met the model buy trigger on the completed daily bar.")
+alertcondition(sell, "Model exit", "{{ticker}} met a model exit condition on the completed daily bar.")
