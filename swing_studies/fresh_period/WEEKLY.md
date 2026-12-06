@@ -27,3 +27,22 @@ To reproduce, use the input paths in fresh_sources.csv and run the following fro
 ```sh
 python weekly.py INPUT_DIR OUTPUT_DIR
 ```
+
+## Two slots reserved for re-entry
+
+Fresh weekly B positions can occupy eight slots. Re-entry positions may use any free slot up to ten total. Re-entries have priority over fresh entries at the same open. Per-position sizing stays at 10%. Cash remains pooled. Run the same command with the additional flag `--reserve-two`.
+
+| Stop and trigger | Weekly B fills | Retry fills base / stress | Base CAGR | Base max DD | Stress CAGR | Stress max DD |
+|---|---:|---:|---:|---:|---:|---:|
+| Hold to weekly S, original ten slots | 68 | 0 / 0 | 7.95% | 19.86% | 7.30% | 20.51% |
+| Hold to weekly S, eight fresh slots | 53 | 0 / 0 | 7.41% | 18.30% | 6.92% | 18.88% |
+| Candle stop only | 90 | 0 / 0 | 0.62% | 30.00% | −0.24% | 31.51% |
+| Candle stop + daily B | 90 | 11 / 11 | 1.31% | 30.38% | 0.37% | 31.89% |
+| Candle stop + breakout | 100 | 26 / 24 | −0.26% | 35.49% | −1.34% | 37.33% |
+| Swing stop only | 65 | 0 / 0 | 5.28% | 24.32% | 4.70% | 25.41% |
+| Swing stop + daily B | 65 | 1 / 1 | 5.39% | 24.64% | 4.81% | 25.76% |
+| Swing stop + breakout | 65 | 1 / 1 | 5.39% | 24.64% | 4.81% | 25.76% |
+
+Both swing-stop triggers filled AXISBANK on 2 November 2017. The sample gives only one independent observation for comparing those triggers. The candle-stop daily B filled 11 of 16 qualifying signals per cost case. Three were blocked by slot capacity and two by insufficient cash to buy one share.
+
+[Comparison with unreserved portfolios](reserved_comparison.csv) · [All metrics and blocked fills](reserved_results.csv) · [Daily equity](reserved_equity.csv) · [Fills](reserved_fills.csv.gz)

@@ -1,9 +1,14 @@
 """Run python weekly.py INPUT_DIR EXISTING_OUTPUT_DIR using the fresh_period input manifest."""
 import runpy
+import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
+reserved = sys.argv[3:] == ["--reserve-two"]
+if sys.argv[3:] and not reserved:
+    raise SystemExit("Optional flag: --reserve-two")
+prefix = "reserved" if reserved else "weekly"
 data = runpy.run_path(str(Path(__file__).with_name("fresh_replay.py")))
 dates, keys, out = (data[k] for k in ("dates", "keys", "out"))
 c, o, h, raw_low, factors, mask, sma = (data[k] for k in ("c","o","h","lo","f","mask","sma"))
@@ -31,7 +36,7 @@ participation = ((c>sma)&eligible).sum(axis=1) / eligible.sum(axis=1)
 highs = ((h>top)&mask).sum(axis=1)
 lows = ((low<bottom)&mask).sum(axis=1)
 good = (participation>.5)&(highs>lows)
-pd.DataFrame(dict(eligible=eligible.sum(axis=1),above50=participation,highs=highs,lows=lows,good=good)).to_csv(out/"weekly_breadth.csv")
+pd.DataFrame(dict(eligible=eligible.sum(axis=1),above50=participation,highs=highs,lows=lows,good=good)).to_csv(out/f"{prefix}_breadth.csv")
 def next_open(frame):
     return frame.shift(1,fill_value=False).to_numpy()
 initial = next_open(b & mask & liquid)
@@ -50,6 +55,7 @@ for stop_kind, trigger in [("hold","none")] + [(k,t) for k in ("candle","swing")
     for fee in (.0025,.005):
         cash = 1e6
         q = np.zeros(len(keys))
+        retry_position = np.zeros(len(keys), dtype=bool)
         stop = np.full(len(keys),np.nan)
         waiting = np.zeros(len(keys),dtype=bool)
         curve, exposure = [], []
@@ -63,6 +69,7 @@ for stop_kind, trigger in [("hold","none")] + [(k,t) for k in ("candle","swing")
                     assert not q[dst], "Merged positions require a lot-specific stop"
                     conversion = factor[i,src]*13.9/factor[i,dst]
                     q[dst],stop[dst] = q[src]*conversion,stop[src]/conversion
+                    retry_position[dst] = retry_position[src]
                     q[src],stop[src] = 0,np.nan
                     fills.append((label,date,keys[dst],"IDFCBANK","merger",q[dst]*factor[i,dst],np.nan))
                 waiting[src] = False
@@ -80,9 +87,11 @@ for stop_kind, trigger in [("hold","none")] + [(k,t) for k in ("candle","swing")
             mark = marks[i-1] if i else po
             account = cash+np.nansum(q*np.where(np.isfinite(po),po,mark))
             candidates = np.flatnonzero((initial[i]|again)&(q==0)&np.isfinite(po))
-            for j in sorted(candidates,key=lambda j:ref[i,j]):
+            for j in sorted(candidates,key=lambda j:(reserved and not again[j],ref[i,j])):
                 if np.count_nonzero(q)>=10:
                     full += int(again[j])
+                    continue
+                if reserved and not again[j] and np.count_nonzero((q>0)&~retry_position)>=8:
                     continue
                 floor = swing[i,j] if stop_kind=="swing" else (daily_low[i,j] if again[j] else weekly_low[i,j])
                 if stop_kind!="hold" and not 0<floor<po[j]:
@@ -93,6 +102,7 @@ for stop_kind, trigger in [("hold","none")] + [(k,t) for k in ("candle","swing")
                 if shares<=0:
                     no_cash += int(again[j])
                     continue
+                retry_position[j] = again[j]
                 q[j] = shares/factor[i,j]
                 cash -= shares*price*(1+fee)
                 stop[j] = np.nan if stop_kind=="hold" else floor
@@ -108,13 +118,14 @@ for stop_kind, trigger in [("hold","none")] + [(k,t) for k in ("candle","swing")
             value = np.nansum(q*marks[i])
             curve.append(cash+value)
             exposure.append(value/curve[-1])
+            assert not reserved or np.count_nonzero((q>0)&~retry_position)<=8
             assert cash>=-1e-6 and np.count_nonzero(q)<=10
         assert eligible_retry == nretry + unavailable_open + full + invalid + no_cash
         eq = np.array(curve)
         curves[label] = eq
         summaries.append([label,100*((eq[-1]/1e6)**(365.25/(dates[-1]-dates[0]).days)-1),100*(1-eq/np.maximum.accumulate(eq)).max(),nretry,nstop,100*np.mean(exposure),stale,int(((q>0)&~np.isfinite(closing[-1])).sum()),eligible_retry,unavailable_open,full,invalid,no_cash])
-pd.DataFrame(curves,index=dates).to_csv(out/"weekly_equity.csv")
-pd.DataFrame(fills,columns=["portfolio","date","security","ticker","event","shares","raw_price"]).to_csv(out/"weekly_fills.csv.gz",index=False)
+pd.DataFrame(curves,index=dates).to_csv(out/f"{prefix}_equity.csv")
+pd.DataFrame(fills,columns=["portfolio","date","security","ticker","event","shares","raw_price"]).to_csv(out/f"{prefix}_fills.csv.gz",index=False)
 results=pd.DataFrame(summaries,columns=["portfolio","CAGR_pct","max_DD_pct","reentries","stopouts","exposure_pct","stale_sessions","terminal_stale","eligible_retry","missing_open","full_slots","invalid_stop","cash_below_one_share"])
-results.to_csv(out/"weekly_results.csv",index=False)
+results.to_csv(out/f"{prefix}_results.csv",index=False)
 print(results.round(2).to_string(index=False))
