@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-data = runpy.run_path(str(Path(__file__).resolve().parents[1]/"fresh_period"/"fresh_replay.py"))
+data = runpy.run_path(str(Path(__file__).resolve().parents[1]/"fresh_period"/"fresh_replay.py"),init_globals=globals().get("replay_settings",{}))
 c,o,h,lo,f,dates,mask,out = (data[k] for k in ("c","o","h","lo","f","dates","mask","out"))
 low = lo*f
 ema = c.ewm(span=20,adjust=False).mean()

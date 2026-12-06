@@ -80,24 +80,38 @@ for m,days in pd.Series(dates,index=dates).groupby(dates.to_period("M")):
         mask.loc[day]=keys.isin(active)
     recon.append([str(m),len(active^months[str(m)])])
 pd.DataFrame(recon,columns=["month","month_end_disagreement"]).to_csv(out/"fresh_membership_audit.csv",index=False)
-actions=pd.read_csv(w/"fresh_actions.csv")
-actions=actions[actions.exdate.between("2015-01-01","2019-12-31")].copy()
-f=pd.DataFrame(1.,index=dates,columns=keys); alog=[]
-hist={s:set(g.security) for s,g in a.groupby("SYMBOL")}
-for row in actions.itertuples():
-    day=pd.Timestamp(row.exdate); names=hist.get(row.symbol,set())
-    if not names and by_symbol.get(row.symbol) in keys:names={by_symbol[row.symbol]}
-    if len(names)!=1 or day not in dates:continue
-    k=next(iter(names)); desc=row.subject.lower()
-    if pd.isna(raw.loc[day,k]):continue
-    ratio=re.search(r'bonus[^:]{0,40}?(\d+)\s*:\s*(\d+)',desc)
-    nums=re.findall(r'(?:rs\.?|re\.?|inr)\s*(\d+(?:\.\d+)?)',desc)
-    if ratio: factor=1+int(ratio[1])/int(ratio[2])
-    elif len(nums)>=2 and "bonus" not in desc:factor=float(nums[0])/float(nums[1])
-    else:factor=np.nan
-    alog.append([day,k,row.symbol,row.subject,factor])
-    if np.isfinite(factor) and factor>0:f.loc[day,k]*=factor
-actions_applied=pd.DataFrame(alog,columns=["date","security","symbol","subject","share_factor"])
+if "action_register" in globals():
+    reg=pd.read_csv(action_register,parse_dates=["date"])
+    f=pd.DataFrame(1.,index=dates,columns=keys)
+    for r in reg.itertuples():
+        if r.security in keys and r.parent_factor!=1:
+            apply_date=dates.searchsorted(r.date)
+            if apply_date<len(dates):
+                f.loc[dates[apply_date],r.security]*=r.parent_factor
+    actions_applied=reg.rename(columns={"disclosure":"subject","parent_factor":"share_factor"}).copy()
+    # Preserve the original strategy's documented unresolved-debenture entry exclusion.
+    blocked=(actions_applied.symbol=="BRITANNIA") & (actions_applied.date=="2019-08-22")
+    actions_applied.loc[blocked,"share_factor"]=np.nan
+    alog=actions_applied
+else:
+    actions=pd.read_csv(w/"fresh_actions.csv")
+    actions=actions[actions.exdate.between("2015-01-01","2019-12-31")].copy()
+    f=pd.DataFrame(1.,index=dates,columns=keys); alog=[]
+    hist={s:set(g.security) for s,g in a.groupby("SYMBOL")}
+    for row in actions.itertuples():
+        day=pd.Timestamp(row.exdate); names=hist.get(row.symbol,set())
+        if not names and by_symbol.get(row.symbol) in keys:names={by_symbol[row.symbol]}
+        if len(names)!=1 or day not in dates:continue
+        k=next(iter(names)); desc=row.subject.lower()
+        if pd.isna(raw.loc[day,k]):continue
+        ratio=re.search(r'bonus[^:]{0,40}?(\d+)\s*:\s*(\d+)',desc)
+        nums=re.findall(r'(?:rs\.?|re\.?|inr)\s*(\d+(?:\.\d+)?)',desc)
+        if ratio: factor=1+int(ratio[1])/int(ratio[2])
+        elif len(nums)>=2 and "bonus" not in desc:factor=float(nums[0])/float(nums[1])
+        else:factor=np.nan
+        alog.append([day,k,row.symbol,row.subject,factor])
+        if np.isfinite(factor) and factor>0:f.loc[day,k]*=factor
+    actions_applied=pd.DataFrame(alog,columns=["date","security","symbol","subject","share_factor"])
 actions_applied.to_csv(out/"fresh_actions_audit.csv",index=False)
 f=f.cumprod(); c=raw*f; o=op*f; h=hi*f
 ema=c.ewm(span=5,adjust=False).mean(); sma=c.rolling(50).mean()

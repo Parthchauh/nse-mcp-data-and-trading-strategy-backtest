@@ -1,0 +1,7 @@
+version,case,symbol,date,prior_close,open,trade_R,overnight_R,classification,fix
+old,1,BIOCON,2016-06-24,719.3,708.9,6.627142137405761,-0.3142767781190834,real gap,retain actual opening print
+old,1,BAJFINANCE,2016-09-08,11393.3,1153.9,-16.35111353627939,-27.107952486566617,unadjusted corporate action,use 10x combined factor
+v2,1,BIOCON,2016-06-24,719.3,708.9,6.627156686343292,-0.3142767781190833,real gap,retain actual opening print
+old,2,BIOCON,2016-06-24,719.3,708.9,6.453738033917297,-0.3097187664258895,real gap,retain actual opening print
+old,2,BAJFINANCE,2016-09-08,11393.3,1153.9,-16.04823809111763,-26.494139095761202,unadjusted corporate action,use 10x combined factor
+v2,2,BIOCON,2016-06-24,719.3,708.9,6.453766709780737,-0.3097187664258895,real gap,retain actual opening print

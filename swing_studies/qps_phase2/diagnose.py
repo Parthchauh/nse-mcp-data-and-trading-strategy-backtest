@@ -4,12 +4,13 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-dest=Path(__file__).resolve().parent
-base=dest.parent/"qps_phase1"
-g=runpy.run_path(str(base/"baseline.py"))
+inputs=Path(__file__).resolve().parent
+dest=Path(globals().get("diagnostic_dir",inputs))
+base=Path(globals().get("ledger_dir",inputs.parent/"qps_phase1"))
+g=globals().get("replay") or runpy.run_path(str(base/"baseline.py"))
 data=g["data"]
 dates,c,h,low,mask=g["dates"],g["c"],g["h"],g["low"],g["mask"]
-b=pd.read_csv(dest/"benchmark.csv",index_col="date",parse_dates=True).Close
+b=pd.read_csv(inputs/"benchmark.csv",index_col="date",parse_dates=True).Close
 a50,a200=b.rolling(50).mean(),b.rolling(200).mean()
 reg=pd.Series(np.where(b>a50,"above50","below50"),index=b.index)+"/"+np.where(b>a200,"above200","below200")
 reg=reg.where(a200.notna()).reindex(dates).ffill()
@@ -23,7 +24,7 @@ depth=1-low.shift()/h.shift(2).rolling(20).max()
 snap=data["snap"].copy()
 snap["available"]=pd.to_datetime(snap.pit_available_date)
 sector=snap.sort_values("available").groupby("security")
-caps=pd.read_csv(dest/"bands.csv",parse_dates=["available"])
+caps=pd.read_csv(inputs/"bands.csv",parse_dates=["available"])
 dates2=dates[dates.year>=2016]
 all_stats=[]; clusters=[]; annual=[]; summary=[]; histogram=[]
 def bucket(value,edges):
