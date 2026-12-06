@@ -1,4 +1,6 @@
-# Daily EMA5/SMA50 on historical Nifty 500 members
+﻿# Daily EMA5/SMA50 on historical Nifty 500 members
+
+[Weekly B/S, both stops and breadth-filtered re-entry](WEEKLY.md)
 
 1 January 2015 through 31 December 2019 · 1,234 sessions · ₹10 lakh starting cash
 
