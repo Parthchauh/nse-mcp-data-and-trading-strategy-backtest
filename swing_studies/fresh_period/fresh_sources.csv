@@ -1,0 +1,11 @@
+input_path,source,sha256
+historical_membership/output/pit_nifty_500.csv,https://raw.githubusercontent.com/prathmeshgupta/nifty-pit-universe/2cb41455d07418748f9bfce2039ca6d241fab011/output/pit_nifty_500.csv,0b68b59b61a22cc70c636b2dd21730823fceee6ab407a7ea21a7f32e45f69a0a
+historical_membership/data/namechange.csv,https://raw.githubusercontent.com/prathmeshgupta/nifty-pit-universe/2cb41455d07418748f9bfce2039ca6d241fab011/data/namechange.csv,b77157346bd6e81f625e633c501d5c9b92dfdb37b7d6628234bc0b9d9e354d9a
+historical_membership/data/EQUITY_L.csv,https://raw.githubusercontent.com/prathmeshgupta/nifty-pit-universe/2cb41455d07418748f9bfce2039ca6d241fab011/data/EQUITY_L.csv,74c7336d47140c0255139dc8bdf3c3199cf38a06ff108386d5afa9222feb191d
+fresh_years/2015.tar.bz2,https://raw.githubusercontent.com/gadiyar/NSEBhavcopy/HEAD/zips/2015.tar.bz2,6d40030f1dd988f7eb8c00a3b6ee98bd643a1d911cf26506f0493258f478b2b9
+fresh_years/2016.tar.bz2,https://raw.githubusercontent.com/gadiyar/NSEBhavcopy/HEAD/zips/2016.tar.bz2,2f2b22a85772bfaa0123ee05c360a4e6aa73b5e5c64ad180ded60150aaa7a5f6
+fresh_years/2017.tar.bz2,https://raw.githubusercontent.com/gadiyar/NSEBhavcopy/HEAD/zips/2017.tar.bz2,7c1d898a04dc5451df5423187785d417dce96aeec99aa183cc614224cd38d03b
+fresh_years/2018.tar.bz2,https://raw.githubusercontent.com/gadiyar/NSEBhavcopy/HEAD/zips/2018.tar.bz2,75570be533ee4ee49460a6cf3a9191821f239bc7c4e819d3f0374c0a8b1d8aba
+fresh_years/2019.tar.bz2,https://raw.githubusercontent.com/gadiyar/NSEBhavcopy/HEAD/zips/2019.tar.bz2,34d319fb1cb0eb22c021ef0bbb872a6f5281771c30f0cc1a82592bbd19763001
+fresh_actions.csv,https://raw.githubusercontent.com/SandeepMandhan/ekdost-nse-data/main/meta/corpactions.csv,b84b27013748f3d8353a41be59587f53a04d45f255ca250ca681bd36b182f250
+index_events.csv,included alongside this manifest,c38cf6f3df831bdfd7de80ac3ef963056f46b72bae6fdc492343753833b3fe5a

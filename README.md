@@ -1,5 +1,7 @@
 # Nifty 500 swing research
 
+[Fresh five-year test of the daily EMA5/SMA50 strategy with historical membership, 2015–2019](swing_studies/fresh_period/README.md)
+
 **Five years of NSE cash-equity data · 6 Dec 2021 to 4 Dec 2026**
 
 | Snapshot securities | Admitted to simulation | Variants simulated | Variants blocked | Cost cases |
